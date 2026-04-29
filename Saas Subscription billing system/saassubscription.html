@@ -1,0 +1,31 @@
+<template>
+
+    <lightning-card title="Payment">
+
+        <div class="slds-align_absolute-center slds-text-align_center slds-p-around_medium">
+
+            <div>
+
+                <p><b>Plan:</b> {planName}</p>
+                <p><b>Amount:</b> {amount}</p>
+                <p><b>Status:</b> {status}</p>
+
+                <br/>
+
+                <img src={qrCodeImage} width="200" height="200"/>
+
+                <br/><br/>
+
+                <lightning-button 
+                    label="Pay Now"
+                    variant="brand"
+                    onclick={handlePayment}>
+                </lightning-button>
+
+            </div>
+
+        </div>
+
+    </lightning-card>
+
+</template>
